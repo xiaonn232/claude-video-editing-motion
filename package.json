@@ -1,0 +1,25 @@
+{
+  "name": "claude-video-editing-motion",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "still": "remotion still src/index.ts EditingMotion out/still.png",
+    "render": "remotion render src/index.ts EditingMotion out/editing-motion.mp4 --color-space=bt709",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/lxgw-wenkai": "5.3.1",
+    "@fontsource/noto-sans-sc": "5.3.2",
+    "@fontsource/patrick-hand": "5.3.1",
+    "@remotion/cli": "4.0.440",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.440"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "typescript": "5.9.3"
+  }
+}
